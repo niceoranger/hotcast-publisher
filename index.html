@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>hotcast-publisher — AI 晨报视频发布工具</title>
+  <style>
+    body { font-family: -apple-system, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+           max-width: 760px; margin: 48px auto; padding: 0 24px; line-height: 1.7; color: #1f2933; }
+    h1 { font-size: 1.9rem; margin-bottom: 4px; }
+    .sub { color: #52606d; margin-top: 0; }
+    code { background: #f0f4f8; padding: 2px 6px; border-radius: 4px; }
+    footer { margin-top: 48px; color: #7b8794; font-size: .9rem; }
+    a { color: #0b6e99; }
+  </style>
+</head>
+<body>
+  <h1>hotcast-publisher</h1>
+  <p class="sub">AI 晨报视频自动发布工具 · Personal video publishing tool</p>
+
+  <h2>What this app does</h2>
+  <p>
+    hotcast-publisher is a personal desktop tool that runs on the owner's own computer.
+    It produces short daily news videos (AI 晨报) and uploads them to the owner's own
+    YouTube channel. The Google account that authorizes this app is the owner's own
+    account, and the only channel it ever writes to is that account's channel.
+  </p>
+  <p>The app requests the following YouTube permissions for exactly these purposes:</p>
+  <ul>
+    <li><code>youtube.upload</code> — upload the generated videos to the owner's channel.</li>
+    <li><code>youtube.force-ssl</code> / <code>youtube</code> — set the video thumbnail,
+        submit Chinese captions, and add each video to a monthly playlist on the same channel.</li>
+  </ul>
+  <p>
+    It does not read private data, does not post comments, does not manage subscriptions,
+    and does not touch any other channel. It is not a service offered to third parties.
+  </p>
+
+  <h2>Contact</h2>
+  <p>Support email: <code>charliewang0523@gmail.com</code></p>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a> ·
+    <a href="terms.html">Terms of Service</a>
+  </footer>
+</body>
+</html>
